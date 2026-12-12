@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet the route architects and boutique hospitality partners behind Drashya — Curated Perspectives. Unforgettable Journeys.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E1116'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23C85A32'/%3E%3C/svg%3E">
+  <title>About Us — Drashya</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lucide@1.90.0/dist/umd/lucide.min.js"></script>
+
+  <script defer src="js/data.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header site-header--inner">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-mark" aria-label="Drashya Home">
+        DRASHYA<span class="brand-mark__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="destinations.html" class="site-nav__link">Destinations</a></li>
+          <li><a href="experiences.html" class="site-nav__link">Experiences</a></li>
+          <li><a href="about.html" class="site-nav__link is-active">About</a></li>
+          <li><a href="contact.html" class="site-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm site-header__cta">
+          Plan My Trip <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Mobile Navigation">
+    <div class="mobile-drawer__top">
+      <a href="index.html" class="brand-mark">DRASHYA<span class="brand-mark__dot" aria-hidden="true"></span></a>
+      <button id="drawer-close" class="mobile-drawer__close" type="button" aria-label="Close navigation menu">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Menu">
+      <a href="index.html" class="mobile-drawer__link">Home <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      <a href="destinations.html" class="mobile-drawer__link">Destinations <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      <a href="experiences.html" class="mobile-drawer__link">Experiences <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      <a href="about.html" class="mobile-drawer__link is-active">About <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      <a href="contact.html" class="mobile-drawer__link">Contact <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <a href="contact.html" class="btn btn--primary btn--lg">Plan My Trip</a>
+      <p class="mobile-drawer__meta">Bengaluru &amp; Udaipur Atelier &bull; concierge@drashya.travel</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Brand Story Split -->
+    <section class="page-header" style="border-bottom: 0;">
+      <div class="container story-split">
+        <div class="story-split__copy">
+          <span class="eyebrow">Our Philosophy</span>
+          <h1 style="font-size: var(--text-display); margin-top: 0.65rem;">
+            Rooted in the Sanskrit word <span class="font-italic-accent">Drashya</span>
+          </h1>
+          <p class="lead" style="margin-top: 1.15rem;">
+            In Sanskrit, <em>Drashya</em> means “that which is seen”—a landscape, a perspective, a moment worthy of full attention.
+          </p>
+          <p style="color: var(--text-muted); margin-top: 1rem;">
+            Founded in 2019 between Bengaluru and Udaipur, Drashya began as an antidote to frenetic bucket-list tourism. Instead of packing six towns into three days, our route architects map travel around morning stillness, conservation-led heritage stays, and conversations with people shaping local craft and cuisine.
+          </p>
+          <p style="color: var(--text-muted);">
+            Every departure is personally scouted by our four specialist curators—never outsourced to generic aggregator feeds.
+          </p>
+        </div>
+
+        <div class="media-frame story-split__media reveal-frame" data-fallback-label="Drashya Courtyard Atelier">
+          <img
+            src="https://images.unsplash.com/photo-1790271974873-530c7fbf9d67?auto=format&fit=crop&w=1400&q=80"
+            alt="Sunlit stone arched courtyard framed by palms inside a boutique heritage property"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- GSAP Scroll-Triggered Milestone Counters -->
+    <section class="section section--obsidian" aria-label="Drashya Milestones">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-item__value tabular-nums" data-counter="1450" data-decimals="0" data-suffix="+">1,450+</div>
+            <p class="stat-item__label">Travelers hosted on bespoke &amp; small-group routes</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__value tabular-nums" data-counter="38" data-decimals="0" data-suffix="">38</div>
+            <p class="stat-item__label">Personally scouted itineraries across India &amp; abroad</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__value tabular-nums" data-counter="4.94" data-decimals="2" data-suffix="">4.94</div>
+            <p class="stat-item__label">Average post-journey guest satisfaction rating</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__value tabular-nums" data-counter="64" data-decimals="0" data-suffix="+">64+</div>
+            <p class="stat-item__label">Independent boutique hotel &amp; houseboat partners</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Curators Grid -->
+    <section class="section" aria-labelledby="curators-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Route Architects</span>
+            <h2 id="curators-heading">Meet the <span class="font-italic-accent">Drashya curators</span></h2>
+            <p>Hover any portrait to step into color—every itinerary you book is led directly by one of our four specialists.</p>
+          </div>
+          <a href="contact.html" class="btn btn--outline">
+            Consult With Us <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div id="team-grid" class="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- Boutique Hospitality Partners Marquee -->
+    <section class="section section--tinted" aria-labelledby="partners-heading">
+      <div class="container" style="margin-bottom: 1.5rem;">
+        <span class="eyebrow">Hospitality Collective</span>
+        <h2 id="partners-heading" style="margin-top: 0.5rem;">Independent stays we call partners</h2>
+      </div>
+      <div class="marquee" aria-label="Partner Hospitality Houses">
+        <div id="partner-marquee-track" class="marquee__track"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-mark">DRASHYA<span class="brand-mark__dot" aria-hidden="true"></span></a>
+          <p class="footer-brand__tagline">Curated Perspectives. Unforgettable Journeys. Designing thoughtful, design-led escapes across India and timeless global landscapes.</p>
+          <div class="footer-socials" aria-label="Social Links">
+            <a href="contact.html" class="footer-social-link" aria-label="Visual Journal"><i data-lucide="camera" aria-hidden="true"></i></a>
+            <a href="contact.html" class="footer-social-link" aria-label="Route Compass"><i data-lucide="compass" aria-hidden="true"></i></a>
+            <a href="contact.html" class="footer-social-link" aria-label="Email Concierge"><i data-lucide="mail" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="experiences.html">Experiences</a></li>
+            <li><a href="about.html">About Drashya</a></li>
+            <li><a href="contact.html">Plan My Trip</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Collections</h3>
+          <ul class="footer-links">
+            <li><a href="destinations.html?category=Mountains">Mountain Expeditions</a></li>
+            <li><a href="destinations.html?category=Coastal">Slow Coastal Living</a></li>
+            <li><a href="destinations.html?category=Heritage">Royal Heritage</a></li>
+            <li><a href="destinations.html?category=International">Global Escapes</a></li>
+            <li><a href="destinations.html?category=Culinary">Culinary Trails</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Seasonal Dispatches</h3>
+          <p class="footer-newsletter__copy">Quarterly field notes, new boutique stays, and early-access small group departures.</p>
+          <form id="footer-newsletter-form" class="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input id="newsletter-email" type="email" placeholder="you@domain.com" autocomplete="email" required>
+            <button type="submit" class="btn btn--primary btn--sm">Join</button>
+          </form>
+          <p id="newsletter-status" class="newsletter-form__status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Drashya Travel Atelier. Crafted for a College Web Development Showcase.</span>
+        <span>Bengaluru &bull; Udaipur &bull; +91 80 4120 8890</span>
+      </div>
+    </div>
+    <div class="footer-watermark" aria-hidden="true">DRASHYA</div>
+  </footer>
+</body>
+</html>

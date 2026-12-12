@@ -1,0 +1,83 @@
+/* ==========================================================================
+   Drashya Design System Tokens
+   Editorial palette, fluid typography, spacing, radii, and elevation
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --bg-canvas: #FAF9F6;
+  --bg-canvas-alt: #F2EFE9;
+  --bg-surface: #FFFFFF;
+  --bg-obsidian: #0E1116;
+  --bg-obsidian-elevated: #171C24;
+
+  /* Ink & Borders */
+  --text-primary: #16191E;
+  --text-muted: #5F6672;
+  --text-on-dark: #FAF9F6;
+  --text-on-dark-muted: rgba(250, 249, 246, 0.72);
+  --border-subtle: rgba(22, 25, 30, 0.1);
+  --border-strong: rgba(22, 25, 30, 0.2);
+  --border-dark: rgba(250, 249, 246, 0.14);
+
+  /* Brand Accents */
+  --accent-primary: #C85A32;
+  --accent-primary-hover: #AF4B26;
+  --accent-primary-soft: rgba(200, 90, 50, 0.12);
+  --accent-secondary: #1F4E5F;
+  --accent-secondary-soft: rgba(31, 78, 95, 0.12);
+  --accent-gold: #D4A359;
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.14);
+  --glass-bg-strong: rgba(250, 249, 246, 0.88);
+  --glass-bg-dark: rgba(14, 17, 22, 0.56);
+  --glass-border: rgba(255, 255, 255, 0.26);
+  --glass-blur: blur(16px);
+
+  /* Typography Families */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(2.75rem, 5.4vw + 1rem, 5.5rem);
+  --text-display: clamp(2.15rem, 3.5vw + 0.85rem, 3.85rem);
+  --text-h2: clamp(1.75rem, 2.4vw + 0.75rem, 2.75rem);
+  --text-h3: clamp(1.3rem, 1.2vw + 0.75rem, 1.75rem);
+  --text-lead: clamp(1.05rem, 0.65vw + 0.85rem, 1.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Spacing & Layout */
+  --container-max: 1320px;
+  --gutter: clamp(1.25rem, 3.2vw, 2.5rem);
+  --section-py: clamp(4rem, 7vw, 7.5rem);
+  --nav-height: 78px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Soft Ambient Shadows */
+  --shadow-sm: 0 4px 14px rgba(14, 17, 22, 0.05);
+  --shadow-md: 0 12px 32px rgba(14, 17, 22, 0.08);
+  --shadow-lg: 0 24px 56px rgba(14, 17, 22, 0.12);
+  --shadow-glass: 0 18px 48px rgba(14, 17, 22, 0.26);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 380ms;
+  --duration-slow: 640ms;
+
+  /* Layering */
+  --z-base: 1;
+  --z-sticky: 30;
+  --z-header: 50;
+  --z-drawer: 70;
+  --z-modal: 90;
+  --z-toast: 110;
+}
